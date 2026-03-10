@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>SOMOR · PORTFOLIO</title>
+
+  <!-- Animate.css (keeping for hero) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Font: Outfit + Inter -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- PREMIUM CINEMATIC BACKGROUND -->
+  <div class="premium-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="particle-container">
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+    </div>
+  </div>
+
+  <!-- FIXED HEADER -->
+  <header>
+    <div class="header-container">
+      <div class="logo">SOMOR <span style="font-weight:300; color:#38bdf8;">⦿</span></div>
+      <nav class="nav-desktop">
+        <a href="#home">Home</a> <a href="#about">About</a> <a href="#education">Edu</a>
+        <a href="#skills">Skills</a> <a href="#work">Work</a> <a href="#projects">Projects</a> <a
+          href="#contact">Contact</a>
+      </nav>
+      <label for="mobile-menu-checkbox" class="menu-toggle"><i class="fas fa-bars"></i></label>
+    </div>
+  </header>
+
+  <input type="checkbox" id="mobile-menu-checkbox">
+
+  <!-- mobile overlay -->
+  <div class="mobile-nav">
+    <label for="mobile-menu-checkbox" class="close-btn"><i class="fas fa-times"></i></label>
+    <a href="#home" onclick="document.getElementById('mobile-menu-checkbox').checked = false;">Home</a>
+    <a href="#about" onclick="document.getElementById('mobile-menu-checkbox').checked = false;">About</a>
+    <a href="#education" onclick="document.getElementById('mobile-menu-checkbox').checked = false;">Education</a>
+    <a href="#skills" onclick="document.getElementById('mobile-menu-checkbox').checked = false;">Skills</a>
+    <a href="#work" onclick="document.getElementById('mobile-menu-checkbox').checked = false;">Work</a>
+    <a href="#projects" onclick="document.getElementById('mobile-menu-checkbox').checked = false;">Projects</a>
+    <a href="#contact" onclick="document.getElementById('mobile-menu-checkbox').checked = false;">Contact</a>
+  </div>
+
+  <!-- BACK TO HOME BUTTON -->
+  <a href="#home" class="back-to-home" id="backToHome"><i class="fas fa-arrow-up"></i></a>
+
+  <!-- HERO (keeping original animate.css animations) -->
+  <section id="home">
+    <div class="container hero">
+      <div class="hero-content animate__animated animate__fadeInLeft">
+        <h1>SOMOR</h1>
+        <div class="hero-badge"><i class="fas fa-crown" style="color:#fbbf24;"></i> next‑gen frontend</div>
+        <p class="hero-para">well experienced in UI & UX. Craft digital solutions with beautiful design. Let's turn your
+          ideas into reality.</p>
+        <div class="btn-group">
+          <a href="#contact" class="btn-primary"><i class="fas fa-paper-plane"></i> Start project</a>
+          <a href="#projects" class="btn-outline"><i class="fas fa-arrow-down"></i> Recent work</a>
+        </div>
+      </div>
+      <div class="hero-avatar animate__animated animate__fadeInRight">
+        <img src="images/profile img.jfif" alt="Somor">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT - float animation -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title animate-float">About me</h2>
+      <div class="neo-card animate-float" style="max-width:1000px; margin:0 auto; transition-delay:0.1s;">
+        <i class="fas fa-quote-right"></i>
+        <p style="font-size:1.2rem; font-weight:300;">I'm Somor, a 22‑year‑old creative developer from Dinajpur,
+          Rangpur, Bangladesh. I merge design thinking with clean code to build digital experiences that feel alive. 4+
+          years of hands‑on work with startups and agencies.</p>
+        <div class="skill-pool">
+          <span class="skill-pill"><i class="fas fa-map-marker-alt"></i> Dinajpur</span>
+          <span class="skill-pill"><i class="fas fa-laptop"></i> Remote first</span>
+          <span class="skill-pill"><i class="fas fa-award"></i> 15+ projects</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION - slide right animation -->
+  <section id="education">
+    <div class="container">
+      <h2 class="section-title animate-slide-right">Education</h2>
+      <div class="grid-3">
+        <div class="neo-card animate-slide-right" style="transition-delay:0.1s;"><i class="fas fa-graduation-cap"></i>
+          <h3>Diploma in CST</h3>
+          <p>Thakurgaon poly. 2022–2026 | CGPA 3.9</p>
+        </div>
+        <div class="neo-card animate-slide-right" style="transition-delay:0.2s;"><i class="fas fa-certificate"></i>
+          <h3>frontend cert</h3>
+          <p>Meta · 2024 (React, TS)</p>
+        </div>
+        <div class="neo-card animate-slide-right" style="transition-delay:0.3s;"><i class="fas fa-university"></i>
+          <h3>SSC science</h3>
+          <p>SLS · 2020–2022 | GPA 5.0</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS - with individual boxes and logos -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title animate-scale">Tech stack</h2>
+      <div class="skills-grid animate-scale" style="transition-delay:0.1s;">
+        <!-- Frontend Skills -->
+        <div class="skill-card"><i class="fab fa-html5"></i><span>HTML5</span></div>
+        <div class="skill-card"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+        <div class="skill-card"><i class="fab fa-js"></i><span>JavaScript</span></div>
+        <div class="skill-card"><i class="fab fa-react"></i><span>React</span></div>
+        <div class="skill-card"><i class="fab fa-vuejs"></i><span>Vue.js</span></div>
+        <div class="skill-card"><i class="fab fa-angular"></i><span>Angular</span></div>
+        <div class="skill-card"><i class="fab fa-sass"></i><span>SASS</span></div>
+        <div class="skill-card"><i class="fab fa-tailwindcss"></i><span>Tailwind</span></div>
+
+        <!-- Backend & Tools -->
+        <div class="skill-card"><i class="fab fa-node"></i><span>Node.js</span></div>
+        <div class="skill-card"><i class="fab fa-python"></i><span>Python</span></div>
+        <div class="skill-card"><i class="fas fa-database"></i><span>MongoDB</span></div>
+        <div class="skill-card"><i class="fas fa-database"></i><span>MySQL</span></div>
+        <div class="skill-card"><i class="fab fa-git-alt"></i><span>Git</span></div>
+        <div class="skill-card"><i class="fab fa-github"></i><span>GitHub</span></div>
+        <div class="skill-card"><i class="fas fa-code"></i><span>VS Code</span></div>
+        <div class="skill-card"><i class="fas fa-cloud"></i><span>Firebase</span></div>
+
+        <!-- Design & Other -->
+        <div class="skill-card"><i class="fab fa-figma"></i><span>Figma</span></div>
+        <div class="skill-card"><i class="fas fa-paint-brush"></i><span>Adobe XD</span></div>
+        <div class="skill-card"><i class="fas fa-code-branch"></i><span>Webpack</span></div>
+        <div class="skill-card"><i class="fas fa-bolt"></i><span>Vite</span></div>
+        <div class="skill-card"><i class="fas fa-check-circle"></i><span>Jest</span></div>
+        <div class="skill-card"><i class="fas fa-server"></i><span>REST API</span></div>
+        <div class="skill-card"><i class="fas fa-mobile-alt"></i><span>Responsive</span></div>
+        <div class="skill-card"><i class="fas fa-palette"></i><span>UI/UX</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK EXPERIENCE - rotate animation -->
+  <section id="work">
+    <div class="container">
+      <h2 class="section-title animate-rotate">Experience</h2>
+      <div class="grid-3">
+        <div class="neo-card animate-rotate" style="transition-delay:0.1s;"><i class="fas fa-briefcase"></i>
+          <h3>Frontend intern</h3>
+          <p>CodeCanvas · 2024-25</p><small>Component lib, perf</small>
+        </div>
+        <div class="neo-card animate-rotate" style="transition-delay:0.2s;"><i class="fas fa-globe"></i>
+          <h3>Freelance dev</h3>
+          <p>2023–Present · 12+ Clients</p>
+        </div>
+        <div class="neo-card animate-rotate" style="transition-delay:0.3s;"><i class="fab fa-github"></i>
+          <h3>Open source</h3>
+          <p>Multiple repos · UI & UX Contributions</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS - float animation with staggered delays -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title animate-float">Projects</h2>
+      <div class="grid-auto">
+        <div class="project-card animate-float" style="transition-delay:0.1s;"><img
+            src="https://placehold.co/600x400/0a253b/38bdf8?text=E-COMMERCE" alt="ecom">
+          <h3>UrbanStore</h3>
+          <p>React, Tailwind, cart</p>
+        </div>
+        <div class="project-card animate-float" style="transition-delay:0.2s;"><img
+            src="https://placehold.co/600x400/0a253b/38bdf8?text=WEATHER" alt="weather">
+          <h3>SkyLens</h3>
+          <p>vanilla JS, glass UI</p>
+        </div>
+        <div class="project-card animate-float" style="transition-delay:0.3s;"><img
+            src="https://placehold.co/600x400/0a253b/38bdf8?text=DASHBOARD" alt="dash">
+          <h3>AdminKit</h3>
+          <p>chart.js, redux</p>
+        </div>
+        <div class="project-card animate-float" style="transition-delay:0.4s;"><img
+            src="https://placehold.co/600x400/0a253b/38bdf8?text=AGENCY" alt="agency">
+          <h3>Agency template</h3>
+          <p>gsap, smooth scroll</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGES - slide left animation -->
+  <section>
+    <div class="container">
+      <h2 class="section-title animate-slide-left">Languages</h2>
+      <div class="grid-auto">
+        <div class="neo-card animate-slide-left" style="transition-delay:0.1s;"><i class="fas fa-comment"></i> Bangla
+          (native)</div>
+        <div class="neo-card animate-slide-left" style="transition-delay:0.2s;"><i class="fas fa-comment"></i> English
+          (fluent)</div>
+        <div class="neo-card animate-slide-left" style="transition-delay:0.3s;"><i class="fas fa-comment"></i> Hindi
+          (daily)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOBBIES - scale animation -->
+  <section>
+    <div class="container">
+      <h2 class="section-title animate-scale">Hobbies</h2>
+      <div class="grid-auto">
+        <div class="neo-card animate-scale" style="transition-delay:0.1s;"><i class="fas fa-gamepad"></i> Gaming</div>
+        <div class="neo-card animate-scale" style="transition-delay:0.2s;"><i class="fas fa-headphones"></i> Music</div>
+        <div class="neo-card animate-scale" style="transition-delay:0.3s;"><i class="fas fa-camera"></i> Photography
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT - with two boxes (info + form) -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title animate-rotate">Contact</h2>
+      <div class="contact-grid">
+        <!-- Left box - Contact Info (same as before) -->
+        <div class="contact-info animate-rotate" style="transition-delay:0.1s;">
+          <div class="contact-details">
+            <p><i class="fas fa-envelope"></i> somorchandrashill@gmail.com</p>
+            <p><i class="fas fa-phone-alt"></i> +880 1792675841</p>
+            <p><i class="fas fa-map-marker-alt"></i> Dinajpur, Rangpur, Bangladesh</p>
+          </div>
+          <div class="social-fleet">
+            <a href="#" aria-label="github"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="linkedin"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="dribbble"><i class="fab fa-dribbble"></i></a>
+            <a href="#" aria-label="x"><i class="fab fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <!-- Right box - Contact Form -->
+        <div class="contact-form animate-rotate" style="transition-delay:0.2s;">
+          <form>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" placeholder="Type your message here..." required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Send Message <i class="fas fa-paper-plane"
+                style="margin-left: 8px;"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p> © 2026 Somor Sarkar. All Rights Reserved.</p>
+    <p style="margin-top:0.5rem; opacity:0.6;">Somor Sarkar Frontend Developer & UI/UX Enthusiast creating modern,
+      responsive and user-friendly websites.</p>
+  </footer>
+
+  <!-- scripts for normal scrolling and animations -->
+  <script>
+    // back to home button
+    window.addEventListener('scroll', function () {
+      var backButton = document.getElementById('backToHome');
+      if (window.scrollY > 300) {
+        backButton.classList.add('show');
+      } else {
+        backButton.classList.remove('show');
+      }
+    });
+
+    // Intersection Observer for smooth animations
+    const animatedElements = document.querySelectorAll(
+      '.animate-float, .animate-scale, .animate-slide-right, .animate-slide-left, .animate-rotate'
+    );
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -30px 0px' });
+
+    animatedElements.forEach(el => observer.observe(el));
+
+    // Prevent form submission for demo
+    const form = document.querySelector('form');
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        alert('Thank you for your message! This is a demo form.');
+      });
+    }
+  </script>
+
+</body>
+
+</html>
